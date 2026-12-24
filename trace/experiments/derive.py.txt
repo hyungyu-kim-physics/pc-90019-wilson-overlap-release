@@ -1,0 +1,17 @@
+from sympy import *
+z,u,d,c=symbols('z u d c')
+X=Matrix([[0,1],[1,0]]);Y=Matrix([[0,-I],[I,0]]);J=eye(2)
+M=zeros(8)
+for i,(s,t) in enumerate([(1,1),(-1,1),(-1,-1),(1,-1)]):
+ a=slice(2*i,2*i+2);j=(i+1)%4;b=slice(2*j,2*j+2)
+ M[a,a]=J/2+u*(c*J+d*(s*X+t*Y))
+ M[a,b]=-J*(z if i==3 else 1)/2;M[b,a]=M[a,b].subs(z,1/z)
+ if i<2:
+  A=-s*t*X*Y+s*X-t*Y
+  h=slice(2*i+4,2*i+6)
+  M[a,h]=((1+1/z)*J+(-1)**i*(1-1/z)*A)/4
+  M[h,a]=M[a,h].T.subs({z:1/z,I:-I},simultaneous=True)
+p=Poly(expand(M.det(method='domain-ge')*z**2),z)
+print(p.degree())
+q=rem(p.as_expr(),z**2-(2-u**2)*z+1,z)
+print(factor(rem(q*(2-u**2-z)**2,z**2-(2-u**2)*z+1,z)))

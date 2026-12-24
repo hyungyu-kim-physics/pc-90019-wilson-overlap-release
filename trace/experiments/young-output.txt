@@ -1,0 +1,2 @@
+PASS ordered gauge: 64 directed links, 45 weights, 16 site tests, five negative controls
+Directed Young optimum strictly inside (10.741687,10.741688)

@@ -1,0 +1,17 @@
+import numpy as np
+from scipy.optimize import minimize_scalar
+X=np.array([[0,1],[1,0]]);Y=np.array([[0,-1j],[1j,0]]);I=np.eye(2)
+def mat(u):
+ z=np.exp(2j*np.arcsin(u/2));M=np.eye(8,dtype=complex)/4;D=np.zeros_like(M)
+ for i,(s,t) in enumerate([(1,1),(-1,1),(-1,-1),(1,-1)]):
+  a=slice(2*i,2*i+2);j=(i+1)%4;b=slice(2*j,2*j+2)
+  M[a,b]=-I*(z if i==3 else 1)/2
+  D[a,a]=s*X+t*Y
+  if i<2:
+   A=-s*t*X@Y+s*X-t*Y
+   M[a,2*i+4:2*i+6]=((1+1/z)*I+(-1)**i*(1-1/z)*A)/4
+ return M+M.conj().T,D
+for u in [.00001,.1,2/9,.3]:
+ M,D=mat(u)
+ f=lambda d:-np.linalg.eigvalsh(M/u+d*D)[0]+abs(d)
+ r=minimize_scalar(f);print(u,f(0),r.x,r.fun)

@@ -1,0 +1,6 @@
+k = 0 mean squared inversions = 0
+k = 1 mean squared inversions = 0
+k = 2 mean squared inversions = 1/2
+k = 3 mean squared inversions = 19/6
+k = 4 mean squared inversions = 67/6
+PASS order-averaged comparison < 10.113458 per unit of defect (nonzero defect).

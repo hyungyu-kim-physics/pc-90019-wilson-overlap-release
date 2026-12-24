@@ -1,0 +1,55 @@
+Python 3.12.16 NumPy 2.3.5 SymPy 1.14.0
+PASS cutoff 59/1000 floor 0 certified slack 2117989/500000000
+PASS cutoff 237/4000 floor 587/1000 certified slack 110881/2000000000
+PASS primary, rectangular and prior-root comparisons
+submission/quick_check.py
+PASS low-floor scalar bracket 18 49177937085789/1000000000000000 4917793708579/100000000000000
+PASS low-floor scalar bracket 10743/1000 54960947848379/1000000000000000 2748047392419/50000000000000
+PASS scalar seam ceiling and all three requested cutoffs independently
+PASS ordered gauge: 64 directed links, 45 weights, 16 site tests, five negative controls
+Directed Young optimum strictly inside (10.741687,10.741688)
+k = 0 mean squared inversions = 0
+k = 1 mean squared inversions = 0
+k = 2 mean squared inversions = 1/2
+k = 3 mean squared inversions = 19/6
+k = 4 mean squared inversions = 67/6
+PASS order-averaged comparison < 10.113458 per unit of defect (nonzero defect).
+checks/cyclic.py
+PASS cyclic phase, real spin pair, Laurent recurrence, paper table and deleted-spin control
+checks/collective.py
+PASS 500 250 u 23 positive coefficients
+u**7*(u + 16)/4096
+PASS 550 170 u 24 positive coefficients
+121*u**6*(16129*u + 2000)*(12229009*u + 53592000)/10000000000000000
+PASS 534 169 47/200 21 positive coefficients
+4879681*(9223681600000000000000000000*t**2 + 6526795346767398784080000000000*t + 774422740913864636123604801)/160000000000000000000000000000000000000000
+PASS 534 169 59/250 21 positive coefficients
+12117361*(22518753906250000000000000000*t**2 + 15938906223723866701125000000000*t + 2025807486130377047643516081)/953674316406250000000000000000000000000000
+PASS 534 169 237/1000 21 positive coefficients
+3154956561*(5764801000000000000000000000000*t**2 + 4081472996608603390482000000000000*t + 553746809146150562366416939281)/62500000000000000000000000000000000000000000000
+PASS cutoff 47/800 with 10.743
+checks/corner.py
+PASS exact 8x8 Laurent determinant, flat rank, deleted-edge negative control
+y = 16521/100000 quartic = 6485676307431675841/656100000000000000000000 mass-squared candidate = 437/50000
+y = 41301/250000 quartic = 13415782550105423761/25628906250000000000000000 mass-squared candidate = 1097/125000
+y = 165203/1000000 quartic = -6802332313723970970959/6561000000000000000000000000 mass-squared candidate = 4391/500000
+Numerical family 0 16 spin signs, max defect 0.000000000 min gap squared 1.000000000
+Numerical family 1 16 spin signs, max defect 0.222222218 min gap squared 0.878807191
+Numerical family 2 16 spin signs, max defect 0.084830186 min gap squared 1.222256964
+Numerical family 3 16 spin signs, max defect 0.194127902 min gap squared 0.915033816
+checks/PC90019-independent.py
+1200 numerical cases. Max loss / commutator sum 0.9999998896911452
+PASS pairwise path moments and all-site averaged transport
+checks/transport_trials.py
+restricted 0 pairs 576 second moment 0
+restricted 1 pairs 576 second moment 0
+restricted 2 pairs 576 second moment 1/2
+restricted 3 pairs 576 second moment 19/6
+restricted 4 pairs 576 second moment 67/6
+PASS 1200 numerical trials, 75 per spin sign, seed 90019
+defect range 0.00157593 0.05103334
+sigma_min range 0.99975353 0.99999986
+residual/defect range 0.67453484 1.82709608
+original gap range 0.99947901 2.62687466
+seam gap range 0.99898613 2.62637454
+PASS all checks. Numerical samples are diagnostic only.

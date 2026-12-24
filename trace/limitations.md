@@ -1,0 +1,9 @@
+# Limits of the record
+
+The first automated run attempted a native capture. The probe exited with status 1 and both event streams were empty. The surviving initial log was made separately by a wrapper. The working notes name an intermediate addendum and checker. The [corner](original/corner.jsonl#L1) and [weights](original/young.jsonl#L1) lookups failed. Both RC2 artifacts were subsequently supplied and are represented by a [technical extract](experiments/rc2/mathematical-extract.md) and adapted verifier. The separate RC2 discovery session remains missing. Its reported SLSQP search cannot be inspected directly. The later independent diagnostic is a different file.
+
+The early lifting branch is outside the submitted theorems. Its opening, a failed integer-domain test and the correction are marked in the initial stream. Selections exclude management, unrelated work, identifiers, most build steps, third-party bodies and some partial or mixed outputs. The three parallel investigations shared files. The topology sequence survives as artifacts and a summary with sampled times. It has no matching raw call stream here. The first conceptual transitions to sign cancellation, the Sylvester estimate and the choice of 1.21 are not fully documented. No timestamps were assigned from file modification times or from later tests.
+
+A recorded return need not finish the process. In particular s2, s28, s30, s36 and s42 returned while work was still pending. Later reads can corroborate results but do not supply missing terminal receipts. The status of a shell pipeline can mask a failed step. Look at the tracebacks in initial 46 and revision 15. Shell status in a selected excerpt may concern an omitted part of the same command.
+
+The records document a development sequence. They do not establish completeness, independent priority or external approval.
